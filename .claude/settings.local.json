@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(brew --version)",
+      "Bash(brew install *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -sI http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"home:%{http_code} \" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"courses:%{http_code} \" http://localhost:3000/courses/c1)",
+      "Bash(curl -s -o /dev/null -w \"cart:%{http_code} \" http://localhost:3000/cart)",
+      "Bash(curl -s -o /dev/null -w \"login:%{http_code} \" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"account:%{http_code} \" http://localhost:3000/account)",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill -9)",
+      "Bash(npm audit *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
